@@ -243,7 +243,7 @@ const sendBatch = async (batch, customerId, ACCESS_TOKEN, __dirname) => {
     "./img/6.png",
     "./img/7.png",
     "./img/8.png",
-    "./img/9.jpg",
+    "./img/9.png",
     "./img/10.png",
     "./img/11.png",
     "./img/12.png",
@@ -253,9 +253,9 @@ const sendBatch = async (batch, customerId, ACCESS_TOKEN, __dirname) => {
     "./img/16.png",
     "./img/17.png",
     "./img/18.png",
+    "./img/19.png",
     "./img/20.png",
-    "./img/21.png",
-    "./img/22.png",
+    "
   ];
 
   const batchSize = 5; // প্রতি ব্যাচে ৫ টা পাঠাবে
